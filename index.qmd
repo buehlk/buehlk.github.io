@@ -36,11 +36,21 @@ I usually start from unstructured, multi-modal data. To answer my questions and 
 
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
-[AVERA: A Community-Curated Account List for Research on Digital Far-Right Activities, Radicalization, and Extremist Narratives](https://doi.org/10.5281/zenodo.20444931)
+[Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media](https://doi.org/10.1177/19401612261505959)
+
+Heft, A., Schindler, J., **Buehling, K.**, & Knüpfer, C.
 
 2026
 
+International Journal of Press/Politics
+
+![](img/Star01.gif){fig-align="center" width="20" height="12"}
+
+[AVERA: A Community-Curated Account List for Research on Digital Far-Right Activities, Radicalization, and Extremist Narratives](https://doi.org/10.5281/zenodo.20444931)
+
 Brüggemann, S., Klinker, F., Richter, C., Internetmonitoring, M., Stürenburg, M., **Buehling, K.** et al.
+
+2026
 
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
