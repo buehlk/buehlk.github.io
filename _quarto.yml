@@ -37,7 +37,7 @@ website:
     type: textbox
   page-footer: 
     left: |
-      <span class="faux-block">&#169; 2025 Kilian Buehling</span>
+      <span class="faux-block">&#169; 2026 Kilian Buehling</span>
     
     right: |
       <span class="faux-block"><a>Cool stuff!</a></span>

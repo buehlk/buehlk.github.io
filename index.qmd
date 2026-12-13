@@ -44,6 +44,13 @@ Pasitselska, O., Gagrčin, E., Zhu, Q., **Buehling, K.**, & Chuikina, S.
 
 *Political Communication Report*
 
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/pasitselska_et_al_2026_pcr.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
+
+
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
 [Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media](https://doi.org/10.1177/19401612261505959)
@@ -54,6 +61,14 @@ Heft, A., Schindler, J., **Buehling, K.**, & Knüpfer, C.
 
 International Journal of Press/Politics
 
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/heft_et_al_2026.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
+
+
+
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
 [AVERA: A Community-Curated Account List for Research on Digital Far-Right Activities, Radicalization, and Extremist Narratives](https://doi.org/10.5281/zenodo.20444931)
@@ -61,6 +76,12 @@ International Journal of Press/Politics
 Brüggemann, S., Klinker, F., Richter, C., Internetmonitoring, M., Stürenburg, M., **Buehling, K.** et al.
 
 2026
+
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/brueggemann_et_al_2026.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
 
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
@@ -70,6 +91,11 @@ Brüggemann, S., Klinker, F., Richter, C., Internetmonitoring, M., Stürenburg, 
 2026\
 New Media & Society
 
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/buehling_et_al_2026_veiled.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
 [Rechte Verschwörungstheorien in hyperparteiischen Medien – Was hätte ein Verbot des Compact-Magazins für das anti-demokratische Online-Ökosystem bedeutet?](https://doi.org/10.19222/202618/06)
@@ -77,6 +103,11 @@ New Media & Society
 **Kilian Buehling**, Joana D. Becker, Xixuan Zhang, Annett Heft\
 2025\
 Wissen schafft Demokratie
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/buehling_et_al_2025.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
 
 ![](img/Star01.gif){fig-align="center" width="20" height="12"}
 
@@ -85,6 +116,10 @@ Wissen schafft Demokratie
 Heidi Schulze, **Kilian Buehling**, Maximilian Zehring\
 2025\
 Computational Communication Research\
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/schulze_et_al_2025.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
 \
 
 \

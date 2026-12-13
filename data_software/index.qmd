@@ -10,11 +10,23 @@ Brüggemann, S., Klinker, F., Richter, C., Internetmonitoring, M., Stürenburg, 
 
 -   Dataset access: <https://datenportal-rechtsextremismus.de/en/rex-forschungsdaten/digitale-rex-daten/avera/>
 
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/brueggemann_et_al_2026.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
+
 Schulze, H., Buehling, K., & Zehring, M. (2025). *Telegram COVID-19 Protest Dataset 2020–2022 (TGCPD)*.
 
 -   Dataset paper: [https://doi.org/10.5117/CCR2025.1.9.SCHU](http://127.0.0.1:19236/#0 "https://doi.org/10.5117/CCR2025.1.9.SCHU")
 
 -   Dataset access: <https://doi.org/10.4232/1.1452>
+
+```{=html}
+<a class="btn btn-outline-primary btn-sm" href="/paper_pdfs/schulze_et_al_2025.pdf" download><i class="fa-solid fa-file-arrow-down"></i> PDF download</a>
+```
+
+\
 
 ## Software
 
